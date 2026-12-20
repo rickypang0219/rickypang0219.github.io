@@ -1,5 +1,13 @@
 [
   {
+    "slug": "more-is-different-distributed-market-data",
+    "title": "More Is Different: From a Unified SeqNum Log to Cross-Region Market Data",
+    "date": "2026-12-20",
+    "category": "Distributed systems",
+    "source": "more-is-different-market-data.md",
+    "description": "A reverse-thinking review of building a cross-region futures market-data hub under a < 5 Mbps link: why the immutable sequenced log is legit, where symmetry breaks across latency and consumer boundaries, and how industry systems handle the same phase transitions."
+  },
+  {
     "slug": "regularization-bias-variance",
     "title": "Bias–Variance Tradeoff & Regularization",
     "date": "2023-08-15",
